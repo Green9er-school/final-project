@@ -1,0 +1,23 @@
+:root, [data-bs-theme=light] {
+  /* Primary (Green) */
+  --bs-primary: #2ecc40;
+  --bs-primary-rgb: 46, 204, 64;
+
+  /* Warning (Orange - Header & Cards) */
+  --bs-warning: #f46524;
+  --bs-warning-rgb: 244, 101, 36;
+
+  /* Secondary (Gray) */
+  --bs-secondary: #cfd8dc;
+  --bs-secondary-rgb: 207, 216, 220;
+  --bs-secondary-bg-subtle: #cfd8dc; /* Fixes Logo background */
+}
+
+.bg-orange-white-green{
+  background-image: linear-gradient(
+    180deg,
+    #f46524 0%, 
+    #ffffff 50%, 
+    #2ecc40 100%
+  );
+}
