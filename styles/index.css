@@ -1,4 +1,4 @@
-/*overloads to fix colour and class to make */
+/*overloads to fix colour and class to make gradient*/
 
 :root, [data-bs-theme=light] {
   --bs-success: #2ecc40;
