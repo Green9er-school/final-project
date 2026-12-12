@@ -26,3 +26,8 @@
     #2ecc40 100%
   );
 }
+
+
+.tooltip-inner {
+  text-align: left;
+}

@@ -93,17 +93,17 @@
   .main-content {
     grid-template-columns: 3fr 1fr;
     grid-template-areas:
-      "climate pictures"
-      "time    time"
-      "demo    demo";
+      "people peoplePictures"
+      "landmarks landmarkPictures"
+      "symbols symbolPictures";
   }
 
   .people { grid-area: people; }
-  .pictures { grid-area: pictures; }
+  .peoplePictures { grid-area: peoplePictures; }
   .landmarks { grid-area: landmarks; }
-  .pictures {grid-area: pictures}
+  .landmarkPictures { grid-area: landmarkPictures; }
   .symbols { grid-area: symbols; }
-  .pictures {grid-area: pictures}
+  .symbolPictures { grid-area: symbolPictures; }
 }
 
 .navItem{
