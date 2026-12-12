@@ -1,16 +1,21 @@
-:root, [data-bs-theme=light] {
-  /* Primary (Green) */
-  --bs-primary: #2ecc40;
-  --bs-primary-rgb: 46, 204, 64;
+/*overloads to fix colour and class to make */
 
-  /* Warning (Orange - Header & Cards) */
+:root, [data-bs-theme=light] {
+  --bs-success: #2ecc40;
+  --bs-success-rgb: 46, 204, 64;
+
   --bs-warning: #f46524;
   --bs-warning-rgb: 244, 101, 36;
 
-  /* Secondary (Gray) */
   --bs-secondary: #cfd8dc;
   --bs-secondary-rgb: 207, 216, 220;
-  --bs-secondary-bg-subtle: #cfd8dc; /* Fixes Logo background */
+
+  --bs-info: #90caf9;
+  --bs-info-rgb: 144, 202, 249;
+
+  --bs-primary: #c5dcf0;
+  --bs-primary-rgb: 197, 220, 240;
+
 }
 
 .bg-orange-white-green{
