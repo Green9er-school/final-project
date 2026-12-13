@@ -32,3 +32,20 @@
   text-align: left;
 }
 
+
+.sidebar-col {
+  flex: 0 0 95px;
+  max-width: 95px;
+}
+
+@media (min-width: 768px) {
+  .logo-col {
+    flex: 0 0 120px;
+    max-width: 120px;
+  }
+
+  .nav-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}

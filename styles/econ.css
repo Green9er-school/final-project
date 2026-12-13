@@ -86,7 +86,15 @@
 
   .navigation ul {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 25px;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .navigation ul {
     gap: 40px;
   }
 

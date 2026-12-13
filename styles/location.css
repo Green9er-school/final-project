@@ -86,24 +86,43 @@
 
   .navigation ul {
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 25px;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  .navigation ul {
     gap: 40px;
   }
 
   .main-content {
     grid-template-columns: 3fr 1fr;
     grid-template-areas:
-      "location loc_pictures"
-      "features feat_pictures"
-      "cities cities_pictures";
+      "economy pictures";
   }
 
-  .location { grid-area: location; }
-  .features { grid-area: features; }
-  .cities { grid-area: cities; }
-  .loc_pictures { grid-area: loc_pictures; }
-  .feat_pictures { grid-area: feat_pictures; }
-  .city_pictures { grid-area: cities_pictures; }
+  .economy { grid-area: economy; }
+  .pictures { grid-area: pictures; }
+}
+
+.navItem{
+	border: 2px solid black;
+	background-color: #c5dcf0;
+	padding: 5px;
+}
+
+.navItem:hover {
+  background-color: #6f7fdd;
+  transform: translateY(-2px);
+}
+
+.navItem a {
+  text-decoration: none;
+  color: #000;
+  display: block;
 }
 
 .navItem{
