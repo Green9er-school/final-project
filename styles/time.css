@@ -109,3 +109,8 @@
 	background-color: #c5dcf0;
 	padding: 5px;
 }
+
+.navItem:hover {
+  background-color: #6f7fdd;
+  transform: translateY(-2px);
+}
