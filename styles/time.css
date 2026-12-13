@@ -114,3 +114,9 @@
   background-color: #6f7fdd;
   transform: translateY(-2px);
 }
+
+.navItem a {
+  text-decoration: none;
+  color: #000;
+  display: block;
+}
