@@ -57,3 +57,10 @@ li {
     font-size: 1.2vw;
   }
 }
+
+.logo img {
+  width: 100%;
+  max-width: 75px;
+  height: auto;
+  display: block;
+}

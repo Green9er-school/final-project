@@ -62,7 +62,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
+  text-align: left;
+  flex-direction: column;
 }
 
 .peoplePictures img, .symbolPictures img, .landmarkPictures img {
@@ -71,6 +72,7 @@
   height: auto;
   display: block;
 }
+
 
 .footer {
   grid-area: footer;
