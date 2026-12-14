@@ -109,6 +109,13 @@
 }
 
 .image-box img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+}
+
+.image-box img {
   max-width: 100%;
   height: auto;
   display: block;

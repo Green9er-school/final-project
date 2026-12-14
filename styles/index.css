@@ -38,6 +38,11 @@
   max-width: 95px;
 }
 
+.nav-link:hover {
+  background-color: #6f7fdd !important;
+  transform: translateY(-2px);
+}
+
 @media (min-width: 768px) {
   .logo-col {
     flex: 0 0 120px;
