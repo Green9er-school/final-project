@@ -65,6 +65,13 @@
   text-align: center;
 }
 
+.pictures img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+}
+
 .footer {
   grid-area: footer;
   background-color: #2ecc40;
@@ -99,7 +106,7 @@
   }
 
   .main-content {
-    grid-template-columns: 3fr 1fr;
+    grid-template-columns: 1fr auto;
     grid-template-areas:
       "economy pictures";
   }
